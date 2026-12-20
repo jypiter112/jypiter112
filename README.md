@@ -1,7 +1,7 @@
 👋 Hi, I'm @jypiter112
 
-ICT Student at UTU<br>
-C/C++, Java, python, cybersecurity<br>
+Computer engineering Student at University of Turku<br>
+C/C++,rust,python,java,cybersecurity<br>
 [TryHackMe page](https://tryhackme.com/p/J.Poppps1)<br>
 [LeetCode page](https://leetcode.com/u/joonaylitalok22/)<br>
 <br>
